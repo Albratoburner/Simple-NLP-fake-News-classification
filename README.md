@@ -1,4 +1,4 @@
-# Fake News Detection (Jupyter Notebook)
+# Fake News Detection 
 
 Short project: a binary classifier (fake vs. real) built as a Jupyter notebook using TensorFlow/Keras. The notebook reads two CSV files (fake and real news), preprocesses text, tokenizes and pads sequences, trains an Embedding → LSTM model, and evaluates results with training plots and a confusion matrix.
 
