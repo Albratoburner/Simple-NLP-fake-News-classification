@@ -3,10 +3,10 @@
 Short project: a binary classifier (fake vs. real) built as a Jupyter notebook using TensorFlow/Keras. The notebook reads two CSV files (fake and real news), preprocesses text, tokenizes and pads sequences, trains an Embedding → LSTM model, and evaluates results with training plots and a confusion matrix.
 
 ## Repository layout
-- Untitled.ipynb — main notebook (contains all data loading, preprocessing, model training and evaluation)
-- fake.csv — dataset of fake news articles
-- true.csv — dataset of real news articles
-- README.md — this file
+- Untitled.ipynb : main notebook (contains all data loading, preprocessing, model training and evaluation)
+- fake.csv : dataset of fake news articles
+- true.csv : dataset of real news articles
+- README.md : this file
 
 Install required packages:
 ```bash
